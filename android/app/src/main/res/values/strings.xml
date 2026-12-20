@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Tiro por posición</string>
+    <string name="title_activity_main">Tiro por posición</string>
+    <string name="package_name">ar.tiro.posicion</string>
+    <string name="custom_url_scheme">ar.tiro.posicion</string>
+</resources>

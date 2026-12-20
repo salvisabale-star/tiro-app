@@ -1,0 +1,6 @@
+{
+  "appId": "ar.tiro.posicion",
+  "appName": "Tiro por posición",
+  "webDir": "www",
+  "android": { "backgroundColor": "#14202E" }
+}
