@@ -1616,6 +1616,7 @@
     render();
     setStatus("Se guarda solo en este celular");
   }
+
   init();
 
   /* ---------- vista celular ---------- */
